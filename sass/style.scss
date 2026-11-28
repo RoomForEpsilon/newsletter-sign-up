@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: Roboto;
+    src: url(../assets/fonts/Roboto-Regular.ttf);
+    font-weight: normal;
+    font-display: swap; 
+}
+
+@font-face {
+    font-family: Roboto;
+    src: url(../assets/fonts/Roboto-Bold.ttf);
+    font-weight: bold;
+    font-display: swap;
+}
+
+$white: #FFF;
+$grey: #949494;
+$blue-800: #242742;
+$blue-700:  #36384D;
+$red: #FF6155; 
+$gradient-4-left: #FF6A3A;
+$gradient-4-right: #FF527B;
+
+.text-preset-1 {
+    font-family: Roboto, sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+@mixin textPreset2() {
+    font-family: Roboto, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+} 
+
+.text-preset-2-bold {
+    @include textPreset2();
+    font-weight: bold;
+}
+
+.text-preset-2-regular {
+    @include textPreset2();
+    font-weight: normal;
+}
+
+.text-preset-3 {
+    font-family: Roboto, sans-serif;
+    font-size: .75rem;
+    line-height: 1.5;
+}
+
+/* Sign up form start */
+
+
+
+
+
+
+
+
+
+
+.success-message-container[hidden] {
+    display: none;
+}
+
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
