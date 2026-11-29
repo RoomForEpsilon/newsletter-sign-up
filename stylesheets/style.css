@@ -94,12 +94,21 @@ form {
   flex-direction: column;
 }
 
+form:focus-within {
+  transform: scale(1.05);
+}
+
 .form-label {
   padding-bottom: 0.5rem;
 }
 
 form input {
   padding: 1rem 2.5rem;
+}
+
+form input:focus,
+form input:hover {
+  transform: scale(1.025);
 }
 
 form button {
@@ -114,6 +123,7 @@ form button:hover,
 form button:focus {
   background-color: #36384D;
   cursor: pointer;
+  transform: scale(1.025);
 }
 
 .success-message-container[hidden] {
@@ -154,6 +164,7 @@ form button:focus {
 .dismiss-button:hover {
   background-color: #36384D;
   cursor: pointer;
+  transform: scale(1.1);
 }
 
 .attribution {
