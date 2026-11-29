@@ -18,7 +18,14 @@
 }
 .text-preset-1 {
   font-family: Roboto, sans-serif;
-  font-size: 2.5rem;
+  font-size: 3.5rem;
+}
+@media (width <= 660px) {
+  .text-preset-1 {
+    font-size: 2.5rem;
+  }
+}
+.text-preset-1 {
   font-weight: bold;
 }
 
@@ -29,7 +36,7 @@
   font-weight: bold;
 }
 
-.text-preset-2-regular {
+.text-preset-2 {
   font-family: Roboto, sans-serif;
   font-size: 1rem;
   line-height: 1.5;
@@ -42,9 +49,111 @@
   line-height: 1.5;
 }
 
-/* Sign up form start */
+/* Sign-up form start */
+body,
+main {
+  width: 100%;
+}
+
+.sign-up-form-container[hidden] {
+  display: none;
+}
+
+.banner-picture {
+  width: 100%;
+  margin: auto;
+  display: block;
+}
+
+.banner-picture img {
+  width: 100%;
+  height: auto;
+}
+
+.text-content-wrapper {
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.top-text-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.text-content-wrapper ul {
+  list-style-image: url(../assets/images/icon-list.svg);
+  margin-left: 1.5rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  padding-bottom: 0.5rem;
+}
+
+form input {
+  padding: 1rem 2.5rem;
+}
+
+form button {
+  margin: 1.5rem 0 2.5rem;
+  padding: 1rem 2rem;
+  color: #FFF;
+  background-color: #242742;
+  border-radius: 0.5rem;
+}
+
+form button:hover,
+form button:focus {
+  background-color: #36384D;
+  cursor: pointer;
+}
+
 .success-message-container[hidden] {
   display: none;
+}
+
+.success-message-container {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 9rem 1.5rem 4rem;
+}
+
+.success-message-top-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.success-message-container img {
+  width: 4rem;
+  height: 4rem;
+}
+
+.submitted-email-address {
+  font-weight: bold;
+}
+
+.dismiss-button {
+  background-color: #242742;
+  color: #FFF;
+  padding: 1rem 5.5rem;
+  border-radius: 0.5rem;
+}
+
+.dismiss-button:focus,
+.dismiss-button:hover {
+  background-color: #36384D;
+  cursor: pointer;
 }
 
 .attribution {

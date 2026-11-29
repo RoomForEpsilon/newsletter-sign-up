@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-  <meta name="description" content="A sign up page for the newsletter.">
+  <meta name="description" content="A sign-up page for the newsletter.">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  <link rel="stylesheet" href=".stylesheet/style.css">
+  <link rel="stylesheet" href="./stylesheets/style.css">
+  <script src="./scripts/script.js" defer></script>
   <title>Frontend Mentor | Newsletter sign-up form with success message</title>
 </head>
 <body>
   <main>
       <!-- Sign-up form start -->
     <div class="sign-up-form-container">
-      <picture>
+      <picture class="banner-picture">
         <source
           media="(width > 1024px)" 
           srcset="./assets/images/illustration-sign-up-desktop.svg"
@@ -23,41 +24,48 @@
           srcset="./assets/images/illustration-sign-up-tablet.svg" 
           width="528" 
           height="360">
-        <img 
+        <img
           src="./assets/images/illustration-sign-up-mobile.svg"  
           width="375" 
           height="284" 
           alt="">
       </picture>
-      <h1>Stay updated!</h1>
+      <div class="text-content-wrapper">
+        <div class="top-text-content-wrapper">
+          <h1 class="text-preset-1">Stay updated!</h1>
 
-      <p>Join 60,000+ product managers receiving monthly updates on:</p>
-
-      <ul>
-        <li>Product discovery and building what matters</li>
-        <li>Measuring to ensure updates are a success</li>
-        <li>And much more!</li>
-      </ul>
-      <form action="IDontKnow" method="POST">
-        <label for="user-email">Email address</label>
-        <input 
-          type="email" 
-          name="user-email-address" 
-          id="user-email"
-          placeholder="email@company.com">
-        <button type="submit">Subscribe to monthly newsletter</button>
-      </form>
+          <p class="text-preset-2">Join 60,000+ product managers receiving monthly updates on:</p>
+          <ul>
+            <li class="text-preset-2">Product discovery and building what matters</li>
+            <li class="text-preset-2">Measuring to ensure updates are a success</li>
+            <li class="text-preset-2">And much more!</li>
+          </ul>
+        </div>
+        <form class="subscribe-form" action="IDontKnow" method="POST">
+          <label for="user-email" class="text-preset-3 form-label">Email address</label>
+          <input 
+            class="text-preset-2"
+            type="email" 
+            name="user-email-address" 
+            id="user-email"
+            placeholder="email@company.com"
+            autocomplete="email"
+            required>
+          <button type="submit" class="text-preset-2-bold submit-button">Subscribe to monthly newsletter</button>
+        </form>
+      </div>
     </div>
   <!-- Sign-up form end -->
   <!-- Success message start -->
     <div class="success-message-container" hidden="true">
-      <img src="./assets/images/icon-success.svg" alt="">
-      <h1>Thanks for subscribing!</h1>
+      <div class="success-message-top-container">
+        <img src="./assets/images/icon-success.svg" alt="">
+        <h1 class="text-preset-1">Thanks for subscribing!</h1>
 
-      <p>A confirmation email has been sent to ash@loremcompany.com. 
-      Please open it and click the button inside to confirm your subscription.</p>
-
-      <button>Dismiss message</button>
+        <p class="text-preset-2">A confirmation email has been sent to <span class="submitted-email-address">ash@loremcompany.com</span>. 
+        Please open it and click the button inside to confirm your subscription.</p>
+      </div>
+      <button class="text-preset-2 dismiss-button">Dismiss message</button>
     </div>
   </main>
     <!-- Success message end -->
