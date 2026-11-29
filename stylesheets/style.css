@@ -92,10 +92,16 @@ main {
 form {
   display: flex;
   flex-direction: column;
+  transition-property: transform;
+  transition-duration: 0.5ms;
+  transition-timing-function: ease;
 }
 
 form:focus-within {
   transform: scale(1.05);
+  transition-property: transform;
+  transition-duration: 500ms;
+  transition-timing-function: ease;
 }
 
 .form-label {
@@ -111,19 +117,43 @@ form input:hover {
   transform: scale(1.025);
 }
 
-form button {
+.submit-button {
   margin: 1.5rem 0 2.5rem;
   padding: 1rem 2rem;
+  position: relative;
   color: #FFF;
   background-color: #242742;
   border-radius: 0.5rem;
+  transition-property: opacity;
+  transition-duration: 1000ms;
+  transition-timing-function: ease;
 }
 
-form button:hover,
-form button:focus {
-  background-color: #36384D;
+.submit-button:hover,
+.submit-button:focus {
   cursor: pointer;
   transform: scale(1.025);
+}
+
+.submit-button::before {
+  content: "Subscribe to monthly newsletter";
+  padding: 1rem 2rem;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: 0.5rem;
+  background-image: linear-gradient(#FF6A3A, #FF527B);
+  opacity: 0;
+  transition-property: opacity;
+  transition-duration: 300ms;
+  transition-timing-function: ease-out;
+}
+
+.submit-button:hover::before,
+.submit-button:focus::before {
+  opacity: 1;
 }
 
 .success-message-container[hidden] {
