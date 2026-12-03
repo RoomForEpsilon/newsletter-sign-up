@@ -23,6 +23,7 @@ $grey: #949494;
 $blue-800: #242742;
 $blue-700:  #36384D;
 $red: #FF6155; 
+$red-100: #FFE7E6;
 $gradient-4-left: #FF6A3A;
 $gradient-4-right: #FF527B;
 
@@ -104,20 +105,6 @@ main {
 form {
     display: flex;
     flex-direction: column;
-    transition-property: transform;
-    transition-duration: .500ms;
-    transition-timing-function: ease;
-}
-
-form:focus-within {
-    transform: scale(1.05);
-    transition-property: transform;
-    transition-duration: 500ms;
-    transition-timing-function: ease;
-
-    // .submit-button {
-    //     background-image: linear-gradient($gradient-4-left, $gradient-4-right);
-    // }
 }
 
 .form-label {
@@ -129,7 +116,8 @@ form input {
 }
 
 form input:focus,
-form input:hover {
+form input:hover,
+form input:active {
     transform: scale(1.025);
 }
 
@@ -145,6 +133,11 @@ form input:hover {
     transition-timing-function: ease;
 }
 
+.submit-button span {
+    position: relative;
+    z-index: 1;
+}
+
 .submit-button:hover, 
 .submit-button:focus {
     cursor: pointer;
@@ -152,7 +145,7 @@ form input:hover {
 }
 
 .submit-button::before {
-    content: "Subscribe to monthly newsletter";
+    content: "";
     padding: 1rem 2rem;
     position: absolute;
     top: 0;
@@ -170,6 +163,23 @@ form input:hover {
 .submit-button:hover::before,
 .submit-button:focus::before {
     opacity: 1;
+}
+
+.valid-email-label {
+    color: $red;
+}
+
+.email-label-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+input[type="email"]:user-invalid {
+    border: solid $red;
+    border-radius: .5rem;
+    color: $red;
+    background-color: $red-100;
 }
 
 .success-message-container[hidden] {

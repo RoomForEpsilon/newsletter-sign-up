@@ -97,8 +97,8 @@ Use this section to outline areas that you want to continue focusing on in futur
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+- [Focusing on Focus Styles](https://css-tricks.com/focusing-on-focus-styles/) - This helped me undestand the wider range of tools that people use to brows the internet, and how to create websites to accomodate all those people.  It was interesting.
+- [Focus Management and Inert](https://css-tricks.com/focus-management-and-inert/) - This article discussed focus management.  I haven't got to the inert part.  The article is long, and the contents didn't make much sense to me until I started trying to implement focus myself.
 
 **Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
 
@@ -125,3 +125,5 @@ Describe how you used AI tools (if any) during this project. This helps demonstr
 This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
 
 **Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+
+Answer what did you do, and what do you need to do.

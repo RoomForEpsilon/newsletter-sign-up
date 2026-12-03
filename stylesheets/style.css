@@ -92,16 +92,6 @@ main {
 form {
   display: flex;
   flex-direction: column;
-  transition-property: transform;
-  transition-duration: 0.5ms;
-  transition-timing-function: ease;
-}
-
-form:focus-within {
-  transform: scale(1.05);
-  transition-property: transform;
-  transition-duration: 500ms;
-  transition-timing-function: ease;
 }
 
 .form-label {
@@ -113,7 +103,8 @@ form input {
 }
 
 form input:focus,
-form input:hover {
+form input:hover,
+form input:active {
   transform: scale(1.025);
 }
 
@@ -129,6 +120,11 @@ form input:hover {
   transition-timing-function: ease;
 }
 
+.submit-button span {
+  position: relative;
+  z-index: 1;
+}
+
 .submit-button:hover,
 .submit-button:focus {
   cursor: pointer;
@@ -136,7 +132,7 @@ form input:hover {
 }
 
 .submit-button::before {
-  content: "Subscribe to monthly newsletter";
+  content: "";
   padding: 1rem 2rem;
   position: absolute;
   top: 0;
@@ -154,6 +150,23 @@ form input:hover {
 .submit-button:hover::before,
 .submit-button:focus::before {
   opacity: 1;
+}
+
+.valid-email-label {
+  color: #FF6155;
+}
+
+.email-label-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+input[type=email]:user-invalid {
+  border: solid #FF6155;
+  border-radius: 0.5rem;
+  color: #FF6155;
+  background-color: #FFE7E6;
 }
 
 .success-message-container[hidden] {

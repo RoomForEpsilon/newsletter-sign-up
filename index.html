@@ -41,17 +41,19 @@
             <li class="text-preset-2">And much more!</li>
           </ul>
         </div>
-        <form class="subscribe-form" action="IDontKnow" method="POST">
-          <label for="user-email" class="text-preset-3 form-label">Email address</label>
+        <form class="subscribe-form" action="" method="POST" novalidate>
+          <div class="email-label-container">
+            <label for="user-email-input" class="text-preset-3 form-label">Email address</label>
+          </div>
           <input 
             class="text-preset-2"
             type="email" 
-            name="user-email-address" 
-            id="user-email"
+            name="user-email-address-input" 
+            id="user-email-input"
             placeholder="email@company.com"
             autocomplete="email"
             required>
-          <button type="submit" class="text-preset-2-bold submit-button">Subscribe to monthly newsletter</button>
+          <button type="submit" class="text-preset-2-bold submit-button"><span>Subscribe to monthly newsletter</span></button>
         </form>
       </div>
     </div>
@@ -60,7 +62,7 @@
     <div class="success-message-container" hidden="true">
       <div class="success-message-top-container">
         <img src="./assets/images/icon-success.svg" alt="">
-        <h1 class="text-preset-1">Thanks for subscribing!</h1>
+        <h1 class="text-preset-1" tabindex="-1">Thanks for subscribing!</h1>
 
         <p class="text-preset-2">A confirmation email has been sent to <span class="submitted-email-address">ash@loremcompany.com</span>. 
         Please open it and click the button inside to confirm your subscription.</p>
