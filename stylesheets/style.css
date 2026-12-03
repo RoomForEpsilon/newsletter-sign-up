@@ -49,10 +49,13 @@
   line-height: 1.5;
 }
 
-/* Sign-up form start */
-body,
-main {
+body {
   width: 100%;
+}
+
+/* Sign-up form start */
+main {
+  background-color: #FFF;
 }
 
 .sign-up-form-container[hidden] {
@@ -61,7 +64,7 @@ main {
 
 .banner-picture {
   width: 100%;
-  margin: auto;
+  margin: 0 auto;
   display: block;
 }
 
@@ -217,6 +220,38 @@ input[type=email]:user-invalid {
 
 .attribution a {
   color: hsl(228, 45%, 44%);
+}
+
+@media (660px < width) {
+  body {
+    background-color: #36384D;
+  }
+}
+@media (660px < width <= 1024px) {
+  main {
+    width: 79.1666666667%;
+    margin: 4rem auto;
+    border-radius: 2.25rem;
+    padding: 2.5rem;
+  }
+  .text-content-wrapper ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .success-message-container {
+    height: auto;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 4rem;
+  }
+  .attribution {
+    width: 79.1666666667%;
+    background-color: #FFF;
+    margin: 1rem auto;
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+  }
 }
 
 /*# sourceMappingURL=style.css.map */
