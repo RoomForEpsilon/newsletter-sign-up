@@ -3,7 +3,6 @@ const subscribeForm = document.querySelector(".subscribe-form");
 
 subscribeForm.addEventListener("submit", (e) => {
     e.preventDefault();
-    console.log("Submit started");
     /* Checking if email is valid */
     if (isEmailValid()) {
         togglePages();
@@ -19,7 +18,7 @@ subscribeForm.addEventListener("submit", (e) => {
 
 function isEmailValid() {
     const userEmailInput = document.getElementById("user-email-input");
-    if (userEmailInput.validity.typeMismatch) {
+    if (userEmailInput.validity.typeMismatch || userEmailInput.validity.valueMissing) {
         userEmailInput.setCustomValidity("Enter a valid email");
        
         if (document.querySelector(".valid-email-label") === null) {

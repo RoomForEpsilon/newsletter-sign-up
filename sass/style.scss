@@ -19,7 +19,6 @@
 }
 
 $white: #FFF;
-$grey: #949494;
 $blue-800: #242742;
 $blue-700:  #36384D;
 $red: #FF6155; 
@@ -67,6 +66,7 @@ $tabletSuccessContainerWidth: calc(504/768 * 100%);
 body,
 main {
     width: 100%;
+    min-height: 100vh;
     background-color: $white;
 }
 
@@ -137,9 +137,6 @@ form input:active {
     color: $white;
     background-color: $blue-800;
     border-radius: .5rem;
-    transition-property: opacity;
-    transition-duration: 1000ms;
-    transition-timing-function: ease;
 }
 
 .submit-button span {
@@ -248,7 +245,6 @@ input[type="email"]:user-invalid {
     body,
     main {
         background-color: $blue-700;
-        width: 100%;
 
     } 
 
@@ -273,7 +269,6 @@ input[type="email"]:user-invalid {
 
     .success-message-container {
         height: auto;
-        justify-content: space-between;
         gap: 2rem;
         padding: 4rem;
     }
@@ -281,10 +276,8 @@ input[type="email"]:user-invalid {
 
     .attribution {
         width: $tabletSignUpContainerWidth;
-        background-color: $white;
         margin: 1rem auto;
         border-radius: 1rem;
-        padding: 1rem 2rem;
     }
 
     body:has(.sign-up-form-container[hidden]) .attribution {
@@ -298,7 +291,7 @@ input[type="email"]:user-invalid {
 
     .sign-up-form-container{
         width: $desktop_main_container_width;
-        margin: 4rem auto;
+        margin: 11.375rem auto;
         padding: 2rem;
         display: flex;
         flex-direction: row-reverse;
@@ -317,12 +310,24 @@ input[type="email"]:user-invalid {
         width: 50%;
     }
 
+    .banner-picture img {
+        height: 100%;
+        object-fit: cover;
+        border-radius: 1rem;
+    }
+
     .text-content-wrapper {
-        padding: 2rem 4rem 0rem 2rem;
+        padding-right: 4rem;
+        width: 50%;
+        justify-content: center;
     }
 
     .attribution {
         width: $desktop_main_container_width;
+    }
+
+    .submit-button {
+        margin-bottom: 0;
     }
 
     body:has(.sign-up-form-container[hidden]) .attribution {

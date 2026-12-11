@@ -52,6 +52,7 @@
 body,
 main {
   width: 100%;
+  min-height: 100vh;
   background-color: #FFF;
 }
 
@@ -121,9 +122,6 @@ form input:active {
   color: #FFF;
   background-color: #242742;
   border-radius: 0.5rem;
-  transition-property: opacity;
-  transition-duration: 1000ms;
-  transition-timing-function: ease;
 }
 
 .submit-button span {
@@ -234,7 +232,6 @@ input[type=email]:user-invalid {
   body,
   main {
     background-color: #36384D;
-    width: 100%;
   }
   .sign-up-form-container {
     width: 79.1666666667%;
@@ -254,16 +251,13 @@ input[type=email]:user-invalid {
   }
   .success-message-container {
     height: auto;
-    justify-content: space-between;
     gap: 2rem;
     padding: 4rem;
   }
   .attribution {
     width: 79.1666666667%;
-    background-color: #FFF;
     margin: 1rem auto;
     border-radius: 1rem;
-    padding: 1rem 2rem;
   }
   body:has(.sign-up-form-container[hidden]) .attribution {
     width: 65.625%;
@@ -272,7 +266,7 @@ input[type=email]:user-invalid {
 @media (1024px < width) {
   .sign-up-form-container {
     width: 62.7777777778%;
-    margin: 4rem auto;
+    margin: 11.375rem auto;
     padding: 2rem;
     display: flex;
     flex-direction: row-reverse;
@@ -284,11 +278,21 @@ input[type=email]:user-invalid {
   .banner-picture {
     width: 50%;
   }
+  .banner-picture img {
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1rem;
+  }
   .text-content-wrapper {
-    padding: 2rem 4rem 0rem 2rem;
+    padding-right: 4rem;
+    width: 50%;
+    justify-content: center;
   }
   .attribution {
     width: 62.7777777778%;
+  }
+  .submit-button {
+    margin-bottom: 0;
   }
   body:has(.sign-up-form-container[hidden]) .attribution {
     width: 62.7777777778%;
