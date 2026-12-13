@@ -12,12 +12,14 @@ subscribeForm.addEventListener("submit", async (e) => {
         const submittedEmailAddress = document.querySelector(".submitted-email-address");
         submittedEmailAddress.innerText = userEmail;
 
-        const sendIsSuccessful = await sendData();
-        if (sendIsSuccessful) {
-            togglePages();
-        } else {
-            console.log("Not successful");
-        }
+        togglePages();
+
+        // const sendIsSuccessful = await sendData();
+        // if (sendIsSuccessful) {
+        //     togglePages();
+        // } else {
+        //     console.log("Not successful");
+        // }
     }
 });
 
