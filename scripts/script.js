@@ -21,22 +21,38 @@ function isEmailValid() {
     const userEmailInput = document.getElementById("user-email-input");
     if (userEmailInput.validity.typeMismatch || userEmailInput.validity.valueMissing) {
         userEmailInput.setCustomValidity("Enter a valid email");
+        userEmailInput.setAttribute("aria-invalid", "true");
        
         if (document.querySelector(".valid-email-label") === null) {
 
-            const newLabel = document.createElement("label");
-            newLabel.innerText = "Valid email required";
-            newLabel.classList.add("valid-email-label");
-            newLabel.classList.add("text-preset-2");
-            newLabel.setAttribute("for", "user-email-input");
+            const errorMessage = document.createElement("span");
+            errorMessage.innerText = "Valid email required";
+            errorMessage.classList.add("valid-email-label");
+            errorMessage.classList.add("text-preset-2");
+            errorMessage.setAttribute("id", "email-error-message");
+
+            userEmailInput.setAttribute("aria-describedby", "email-error-message");
+
 
             const emailLabelContainer = document.querySelector(".email-label-container");
-            emailLabelContainer.appendChild(newLabel);
+            emailLabelContainer.appendChild(errorMessage);
         }
+
+        userEmailInput.focus();
         return false;
 
     } else {
+
         userEmailInput.setCustomValidity("");
+        userEmailInput.removeAttribute("aria-invalid");
+        userEmailInput.removeAttribute("aria-describedby");
+        const errorMessage = document.getElementById("email-error-message");
+        if (errorMessage !== null) {
+            errorMessage.remove(); 
+        }
+        
+
+
         return true;
     }
 }
@@ -55,6 +71,6 @@ function togglePages() {
     signUpFormContainer.toggleAttribute("hidden", isHidden);
     const submitButton = document.querySelector(".submit-button");
     const successHeading = document.querySelector(".success-message-container h1");
-        isHidden ? successHeading.focus() : submitButton.focus();
+    isHidden ? successHeading.focus() : submitButton.focus();
 }
 
