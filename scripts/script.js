@@ -1,25 +1,29 @@
 
 const subscribeForm = document.querySelector(".subscribe-form");
 
-subscribeForm.addEventListener("submit", (e) => {
+subscribeForm.addEventListener("submit", async (e) => {
     e.preventDefault();
-    console.log("Submit started");
     /* Checking if email is valid */
     if (isEmailValid()) {
-        togglePages();
 
         /* Writing the email */
         const emailForm = new FormData(subscribeForm);
         const userEmail = emailForm.get("user-email-address-input");
         const submittedEmailAddress = document.querySelector(".submitted-email-address");
         submittedEmailAddress.innerText = userEmail;
+
+        const sendIsSuccessful = await sendData();
+        if (sendIsSuccessful) {
+            togglePages();
+        } else {
+            console.log("Not successful");
+        }
     }
-    console.log("Submit ended");
 });
 
 function isEmailValid() {
     const userEmailInput = document.getElementById("user-email-input");
-    if (userEmailInput.validity.typeMismatch) {
+    if (userEmailInput.validity.typeMismatch || userEmailInput.validity.valueMissing) {
         userEmailInput.setCustomValidity("Enter a valid email");
        
         if (document.querySelector(".valid-email-label") === null) {
@@ -56,5 +60,21 @@ function togglePages() {
     const submitButton = document.querySelector(".submit-button");
     const successHeading = document.querySelector(".success-message-container h1");
         isHidden ? successHeading.focus() : submitButton.focus();
+}
+
+async function sendData() {
+
+    const userEmailInput = document.getElementById("user-email-input");
+    const url = "http://localhost:5162/subscriptions/" + encodeURIComponent(userEmailInput.value);
+    try {
+        const response = await fetch(url, {method: "POST"});
+        if (!response.ok) {
+            throw new Error(`Response status: ${response.status}`);
+        }
+        return true;
+    } catch (error) {
+        console.error(error.message);
+    }
+    return false;
 }
 
