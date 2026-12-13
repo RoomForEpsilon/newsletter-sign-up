@@ -2,7 +2,19 @@ using Microsoft.Data.Sqlite;
 
 
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowFrontend", policy =>
+    {
+        policy.WithOrigins(
+            "http://127.0.0.1:5500",
+            "http://localhost:5500")
+            .WithMethods("GET", "POST")
+            .AllowAnyHeader();
+    });
+});
 var app = builder.Build();
+app.UseCors("AllowFrontend");
 
     {
         using var connection = new SqliteConnection("Data Source=./EmailDatabase.db");   
