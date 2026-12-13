@@ -1,7 +1,7 @@
 
 const subscribeForm = document.querySelector(".subscribe-form");
 
-subscribeForm.addEventListener("submit", async (e) => {
+subscribeForm.addEventListener("submit", (e) => {
     e.preventDefault();
     /* Checking if email is valid */
     if (isEmailValid()) {
@@ -14,12 +14,6 @@ subscribeForm.addEventListener("submit", async (e) => {
 
         togglePages();
 
-        // const sendIsSuccessful = await sendData();
-        // if (sendIsSuccessful) {
-        //     togglePages();
-        // } else {
-        //     console.log("Not successful");
-        // }
     }
 });
 
@@ -62,21 +56,5 @@ function togglePages() {
     const submitButton = document.querySelector(".submit-button");
     const successHeading = document.querySelector(".success-message-container h1");
         isHidden ? successHeading.focus() : submitButton.focus();
-}
-
-async function sendData() {
-
-    const userEmailInput = document.getElementById("user-email-input");
-    const url = "http://localhost:5162/subscriptions/" + encodeURIComponent(userEmailInput.value);
-    try {
-        const response = await fetch(url, {method: "POST"});
-        if (!response.ok) {
-            throw new Error(`Response status: ${response.status}`);
-        }
-        return true;
-    } catch (error) {
-        console.error(error.message);
-    }
-    return false;
 }
 
