@@ -15,7 +15,6 @@ This is a solution to the [Newsletter sign-up form with success message challeng
   - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
 
 ## Overview
 
@@ -33,7 +32,7 @@ Users should be able to:
 
 ### Screenshot
 
-![](./assets/images/screenshot.png)
+![Screenshot of webpage](./assets/images/screenshot.png)
 
 ### Links
 
@@ -48,52 +47,58 @@ Users should be able to:
 - Sass
 - Flexbox
 - Mobile-first workflow
+- JavaScript
+- Fetch API
+- C#
+- ASP.NET Core Minimal APIs
+- ADO.NET
+_ SQLite
 
 ### What I learned
 
-I learned about validating user input, event listeners, and I improved my understanding of fitting images in their containers.  
+I learned about validating user input and using event listeners, and I improved my understanding of fitting images in their containers.  
 
-For validating user input, I used the validity property to check whether the input into a form was a valid email address.  
+To validate user input, I used the validity property to check whether the user entered a valid email address.  
 
-For event listeners, I learned that it's better to use only one event listener event to respond to an event instead of more, because the way one responds can affect the others.  For example, if the first one uses .preventDefault(), the response might stop propagating through to the other event listeners.  The easy fix I made was just to put the code in named functions and run those functions sequentially in one event listener.
+For event listeners, I found it easier to manage my event-handling logic by organizing it into named functions, and calling those functions from a single event listener.
 
-For fitting images in their containers, I used a picture element, and within sat an image element.  In my stylesheets, I changed the width and height of the picture element, and added object-fit to it, but the image didn't change like I expected.  Once I targeted the img in the picture, the image started behaving as I expected.
-
-For this project, I also created an API that stores the emails in a database.
+To fit images in their containers, I used a picture element containing an img element.  In my stylesheets, I changed the width and height of the picture element and added object-fit to it, but the image didn't change as I expected.  Once I targeted the img in the picture, the image started behaving as I expected.
 
 ### Continued development
 
-I'm going to try to create an api that accepts the information from the form and inputs it into a database.
+I'm going to try to create an API that accepts the information from the form and inputs it into a database.
+
+Update: I just finished writing the backend API.  I wrote it using Minimal APIs.  I used SQLite for the database and ADO.NET for the database commands.  
+
+I thought Minimal APIs were a good choice for the project because it was so simple.  It only needed a POST request to send the email address and a GET request to retrieve all the email addresses, although the newsletter sign-up form doesn't use the GET request.  My friend likes using MVC, but I think that overcomplicated this project.  Since he's into using MVC, I tried starting with that, but I stopped because it was too confusing for me.  I think I'll need to work on a project where using MVC would be more beneficial than Minimal APIs, and then I'll be forced to use it and get the hang of it.
+
+I chose SQLite because I'd learned about it on another website, which I'll link to in the Useful resources section.  I also used a good book called Using SQLite for this project.  There's a link to it in the Useful resources section as well. 
+
+I chose to use ADO.NET for this project simply because you have to write SQL.  LINQ and Dapper provide additional abstractions.  I think I'll continue to do that while I'm in my learning phase, but I'll want to switch to using EF Core if I'm working on a professional project.
+
+
 
 ### Useful resources
 
-- [Focusing on Focus Styles](https://css-tricks.com/focusing-on-focus-styles/) - This helped me undestand the wider range of tools that people use to brows the internet, and how to create websites to accomodate all those people.  It was interesting.
-- [Focus Management and Inert](https://css-tricks.com/focus-management-and-inert/) - This article discussed focus management.  I haven't got to the inert part.  The article is long, and the contents didn't make much sense to me until I started trying to implement focus myself.
+- [Focusing on Focus Styles](https://css-tricks.com/focusing-on-focus-styles/) - This helped me understand the wide range of tools that people use to browse the internet and how to create websites to accommodate all those people.  It was interesting.
+- [Focus Management and Inert](https://css-tricks.com/focus-management-and-inert/) - This article discussed focus management.  I haven't gotten to the section about inert yet.  The article is long, and the contents didn't make much sense to me until I started trying to implement focus myself.
 
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+- [The C# Academy](https://thecsharpacademy.com)  A website that teaches you backend development through hands-on projects.
+
+- [Using SQLite](https://www.oreilly.com/library/view/using-sqlite/9781449394592/)  A good book that shows you how to use SQLite.  I read a few tutorials online, which helped.  But working through the first couple of chapters in the book helped me to put everything together.
+
+- [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) An article about the Fetch API, which I used to send the email to the API.
+
+- [ADO.NET Information](https://learn.microsoft.com/en-us/dotnet/framework/data/adonet/) Microsoft's documentation and tutorials about ADO.NET.  I hadn't studied databases before I tried using ADO.NET, and it was confusing.  Looking back, I probably could have asked the AI more questions.  I don't think it's great for absolute beginners, but it's good once you've got some experience under your belt.
 
 ### AI Collaboration
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
-
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
-
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+I used ChatGPT for spelling and asked it questions when I got stuck.  I had it write the part of the API that added CORS to my project because I didn't want to deal with that for this project.  I felt that was a good use of AI because I was focused on learning how to store information in a database and retrieve it. That other stuff is the next rung of the ladder, and I'll get to that later.
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
+- Frontend Mentor - [@RoomForEpsilon](https://www.frontendmentor.io/profile/RoomForEpsilon)
 
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
 
-## Acknowledgments
 
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
 
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
-
-Answer what did you do, and what do you need to do.

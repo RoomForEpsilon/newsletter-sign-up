@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("newsletter-api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f3cc2a0c658213f3fe3be174a95e415b8eb7a828")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f6b75cdbc0f9cefaee716c5dc74668a9bc45318")]
 [assembly: System.Reflection.AssemblyProductAttribute("newsletter-api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("newsletter-api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
