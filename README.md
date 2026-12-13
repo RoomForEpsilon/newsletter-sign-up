@@ -52,7 +52,7 @@ Users should be able to:
 - C#
 - ASP.NET Core Minimal APIs
 - ADO.NET
-_ SQLite
+- SQLite
 
 ### What I learned
 
