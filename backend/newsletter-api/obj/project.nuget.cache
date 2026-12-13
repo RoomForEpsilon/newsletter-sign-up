@@ -1,8 +1,16 @@
 {
   "version": 2,
-  "dgSpecHash": "VdlyxggeMXY=",
+  "dgSpecHash": "APinmajHM60=",
   "success": true,
   "projectFilePath": "/Users/john/Programming/webdev/frontendMentor/js-fundamentals/newsletter-sign-up/backend/newsletter-api/newsletter-api.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/Users/john/.nuget/packages/microsoft.data.sqlite/11.0.1/microsoft.data.sqlite.11.0.1.nupkg.sha512",
+    "/Users/john/.nuget/packages/microsoft.data.sqlite.core/11.0.1/microsoft.data.sqlite.core.11.0.1.nupkg.sha512",
+    "/Users/john/.nuget/packages/sqlite/3.53.4/sqlite.3.53.4.nupkg.sha512",
+    "/Users/john/.nuget/packages/sqlitepclraw.bundle_e_sqlite3/3.0.5/sqlitepclraw.bundle_e_sqlite3.3.0.5.nupkg.sha512",
+    "/Users/john/.nuget/packages/sqlitepclraw.config.e_sqlite3/3.0.5/sqlitepclraw.config.e_sqlite3.3.0.5.nupkg.sha512",
+    "/Users/john/.nuget/packages/sqlitepclraw.core/3.0.5/sqlitepclraw.core.3.0.5.nupkg.sha512",
+    "/Users/john/.nuget/packages/sqlitepclraw.provider.e_sqlite3/3.0.5/sqlitepclraw.provider.e_sqlite3.3.0.5.nupkg.sha512"
+  ],
   "logs": []
 }
