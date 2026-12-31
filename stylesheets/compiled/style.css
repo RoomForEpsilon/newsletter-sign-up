@@ -156,6 +156,10 @@ form input:active {
   opacity: 1;
 }
 
+.submit-button:active {
+  box-shadow: 0 6px 20px #FF6155;
+}
+
 .valid-email-label {
   color: #FF6155;
 }

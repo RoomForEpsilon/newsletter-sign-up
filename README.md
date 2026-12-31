@@ -14,6 +14,7 @@ This is a solution to the [Newsletter sign-up form with success message challeng
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
+  - [Acknowledgments](#acknolwedgements)
 - [Author](#author)
 
 ## Overview
@@ -98,10 +99,11 @@ I chose to use ADO.NET for this project simply because you have to write SQL.  L
 
 I used ChatGPT for spelling and asked it questions when I got stuck.  I had it write the part of the API that added CORS to my project because I didn't want to deal with that for this project.  I felt that was a good use of AI because I was focused on learning how to store information in a database and retrieve it. That other stuff is the next rung of the ladder, and I'll get to that later.
 
+### Acknolwedgements
+
+The user Black Cat inspired me to put a box shadow around the submit button when it is active.  It's a really nice touch!
+
 ## Author
 
 - Frontend Mentor - [@RoomForEpsilon](https://www.frontendmentor.io/profile/RoomForEpsilon)
-
-
-
-
+ 

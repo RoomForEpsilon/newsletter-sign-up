@@ -171,6 +171,11 @@ form input:active {
     opacity: 1;
 }
 
+// From Black Cat.
+.submit-button:active {
+  box-shadow: 0 6px 20px $red;
+}
+
 .valid-email-label {
     color: $red;
 }
